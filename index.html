@@ -1,0 +1,2226 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <meta name="description" content="تجربة تفاعلية حية تستكشف تحول الحرف العربي بين الرسم والخط والاتصال والترميز الرقمي — إعداد غالية المالكي" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ar_AR" />
+  <meta property="og:title" content="مستقبل الحرف العربي الرقمي | إعداد غالية المالكي" />
+  <meta property="og:description" content="اكتشف كيف ينتقل الحرف العربي من صورته المكتوبة إلى عالم المعالجة الرقمية في تجربة تفاعلية متكاملة." />
+  <meta property="og:image" content="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%221200%22%20height%3D%22630%22%20viewBox%3D%220%200%201200%20630%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22bg%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230b081a%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%2255%25%22%20stop-color%3D%22%2319123b%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23281b5e%22/%3E%0A%20%20%20%20%3C/linearGradient%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22accent%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%220%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23e9d5ff%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23a78bfa%22/%3E%0A%20%20%20%20%3C/linearGradient%3E%0A%20%20%3C/defs%3E%0A%20%20%3Crect%20width%3D%221200%22%20height%3D%22630%22%20fill%3D%22url%28%23bg%29%22/%3E%0A%20%20%3Ccircle%20cx%3D%22960%22%20cy%3D%22140%22%20r%3D%22220%22%20fill%3D%22%23a78bfa%22%20opacity%3D%220.12%22/%3E%0A%20%20%3Ccircle%20cx%3D%22220%22%20cy%3D%22520%22%20r%3D%22240%22%20fill%3D%22%23f5d08a%22%20opacity%3D%220.08%22/%3E%0A%20%20%3Crect%20x%3D%2264%22%20y%3D%2264%22%20width%3D%221072%22%20height%3D%22502%22%20rx%3D%2234%22%20fill%3D%22%23130e2c%22%20fill-opacity%3D%220.82%22%20stroke%3D%22%23c4b5fd%22%20stroke-opacity%3D%220.35%22%20stroke-width%3D%222%22/%3E%0A%20%20%3Ctext%20x%3D%221060%22%20y%3D%22155%22%20text-anchor%3D%22end%22%20fill%3D%22%23f5d08a%22%20font-family%3D%22Tajawal%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2228%22%20font-weight%3D%22700%22%3E%D8%A7%D8%AD%D8%AA%D9%81%D8%A7%D8%A1%D9%8B%20%D8%A8%D8%A7%D9%84%D9%8A%D9%88%D9%85%20%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%20%D9%84%D9%84%D8%BA%D8%A9%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%3C/text%3E%0A%20%20%3Ctext%20x%3D%221060%22%20y%3D%22245%22%20text-anchor%3D%22end%22%20fill%3D%22%23fcfaff%22%20font-family%3D%22Cairo%2C%20Tajawal%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2256%22%20font-weight%3D%22800%22%3E%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84%20%D8%A7%D9%84%D8%AD%D8%B1%D9%81%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%20%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%3C/text%3E%0A%20%20%3Ctext%20x%3D%221060%22%20y%3D%22315%22%20text-anchor%3D%22end%22%20fill%3D%22%23e4ddff%22%20font-family%3D%22Tajawal%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2232%22%3E%D9%85%D9%86%20%D8%AC%D9%85%D8%A7%D9%84%20%D8%A7%D9%84%D8%AD%D8%B1%D9%81%20%D8%A5%D9%84%D9%89%20%D8%B0%D9%83%D8%A7%D8%A1%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%84%D8%AC%D8%A9%20%E2%80%94%20%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9%20%D8%AA%D9%81%D8%A7%D8%B9%D9%84%D9%8A%D8%A9%20%D8%AD%D9%8A%D8%A9%3C/text%3E%0A%20%20%3Crect%20x%3D%22740%22%20y%3D%22365%22%20width%3D%22320%22%20height%3D%226%22%20rx%3D%223%22%20fill%3D%22url%28%23accent%29%22/%3E%0A%20%20%3Ctext%20x%3D%221060%22%20y%3D%22435%22%20text-anchor%3D%22end%22%20fill%3D%22%23c4b5fd%22%20font-family%3D%22Tajawal%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2228%22%20font-weight%3D%22700%22%3E%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF%20%D8%BA%D8%A7%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%83%D9%8A%3C/text%3E%0A%20%20%3Ctext%20x%3D%221060%22%20y%3D%22495%22%20text-anchor%3D%22end%22%20fill%3D%22%23b0a6cf%22%20font-family%3D%22IBM%20Plex%20Sans%20Arabic%2C%20Tajawal%2C%20sans-serif%22%20font-size%3D%2224%22%3E%D8%A7%D8%B3%D8%AA%D9%88%D8%AF%D9%8A%D9%88%20%D8%A7%D9%84%D8%AD%D8%B1%D9%88%D9%81%20%C2%B7%20%D8%B1%D8%AD%D9%84%D8%A9%20%D8%A7%D9%84%D9%83%D9%84%D9%85%D8%A9%20%C2%B7%20%D8%A7%D9%84%D8%AE%D8%B7%D9%88%D8%B7%20%C2%B7%20%D8%A7%D9%84%D8%AA%D8%B1%D9%85%D9%8A%D8%B2%20%C2%B7%20%D8%A7%D9%84%D8%AA%D8%B4%D9%83%D9%8A%D9%84%3C/text%3E%0A%20%20%3Ctext%20x%3D%22140%22%20y%3D%22365%22%20text-anchor%3D%22middle%22%20fill%3D%22%23a78bfa%22%20fill-opacity%3D%220.24%22%20font-family%3D%22Amiri%2C%20serif%22%20font-size%3D%22240%22%3E%D8%B6%3C/text%3E%0A%3C/svg%3E" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="مستقبل الحرف العربي الرقمي | إعداد غالية المالكي" />
+  <meta name="twitter:description" content="اكتشف كيف ينتقل الحرف العربي من صورته المكتوبة إلى عالم المعالجة الرقمية في تجربة تفاعلية متكاملة." />
+  <meta name="twitter:image" content="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%221200%22%20height%3D%22630%22%20viewBox%3D%220%200%201200%20630%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22bg%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230b081a%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%2255%25%22%20stop-color%3D%22%2319123b%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23281b5e%22/%3E%0A%20%20%20%20%3C/linearGradient%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22accent%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%220%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23e9d5ff%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23a78bfa%22/%3E%0A%20%20%20%20%3C/linearGradient%3E%0A%20%20%3C/defs%3E%0A%20%20%3Crect%20width%3D%221200%22%20height%3D%22630%22%20fill%3D%22url%28%23bg%29%22/%3E%0A%20%20%3Ccircle%20cx%3D%22960%22%20cy%3D%22140%22%20r%3D%22220%22%20fill%3D%22%23a78bfa%22%20opacity%3D%220.12%22/%3E%0A%20%20%3Ccircle%20cx%3D%22220%22%20cy%3D%22520%22%20r%3D%22240%22%20fill%3D%22%23f5d08a%22%20opacity%3D%220.08%22/%3E%0A%20%20%3Crect%20x%3D%2264%22%20y%3D%2264%22%20width%3D%221072%22%20height%3D%22502%22%20rx%3D%2234%22%20fill%3D%22%23130e2c%22%20fill-opacity%3D%220.82%22%20stroke%3D%22%23c4b5fd%22%20stroke-opacity%3D%220.35%22%20stroke-width%3D%222%22/%3E%0A%20%20%3Ctext%20x%3D%221060%22%20y%3D%22155%22%20text-anchor%3D%22end%22%20fill%3D%22%23f5d08a%22%20font-family%3D%22Tajawal%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2228%22%20font-weight%3D%22700%22%3E%D8%A7%D8%AD%D8%AA%D9%81%D8%A7%D8%A1%D9%8B%20%D8%A8%D8%A7%D9%84%D9%8A%D9%88%D9%85%20%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%20%D9%84%D9%84%D8%BA%D8%A9%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%3C/text%3E%0A%20%20%3Ctext%20x%3D%221060%22%20y%3D%22245%22%20text-anchor%3D%22end%22%20fill%3D%22%23fcfaff%22%20font-family%3D%22Cairo%2C%20Tajawal%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2256%22%20font-weight%3D%22800%22%3E%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84%20%D8%A7%D9%84%D8%AD%D8%B1%D9%81%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%20%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%3C/text%3E%0A%20%20%3Ctext%20x%3D%221060%22%20y%3D%22315%22%20text-anchor%3D%22end%22%20fill%3D%22%23e4ddff%22%20font-family%3D%22Tajawal%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2232%22%3E%D9%85%D9%86%20%D8%AC%D9%85%D8%A7%D9%84%20%D8%A7%D9%84%D8%AD%D8%B1%D9%81%20%D8%A5%D9%84%D9%89%20%D8%B0%D9%83%D8%A7%D8%A1%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%84%D8%AC%D8%A9%20%E2%80%94%20%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9%20%D8%AA%D9%81%D8%A7%D8%B9%D9%84%D9%8A%D8%A9%20%D8%AD%D9%8A%D8%A9%3C/text%3E%0A%20%20%3Crect%20x%3D%22740%22%20y%3D%22365%22%20width%3D%22320%22%20height%3D%226%22%20rx%3D%223%22%20fill%3D%22url%28%23accent%29%22/%3E%0A%20%20%3Ctext%20x%3D%221060%22%20y%3D%22435%22%20text-anchor%3D%22end%22%20fill%3D%22%23c4b5fd%22%20font-family%3D%22Tajawal%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2228%22%20font-weight%3D%22700%22%3E%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF%20%D8%BA%D8%A7%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%83%D9%8A%3C/text%3E%0A%20%20%3Ctext%20x%3D%221060%22%20y%3D%22495%22%20text-anchor%3D%22end%22%20fill%3D%22%23b0a6cf%22%20font-family%3D%22IBM%20Plex%20Sans%20Arabic%2C%20Tajawal%2C%20sans-serif%22%20font-size%3D%2224%22%3E%D8%A7%D8%B3%D8%AA%D9%88%D8%AF%D9%8A%D9%88%20%D8%A7%D9%84%D8%AD%D8%B1%D9%88%D9%81%20%C2%B7%20%D8%B1%D8%AD%D9%84%D8%A9%20%D8%A7%D9%84%D9%83%D9%84%D9%85%D8%A9%20%C2%B7%20%D8%A7%D9%84%D8%AE%D8%B7%D9%88%D8%B7%20%C2%B7%20%D8%A7%D9%84%D8%AA%D8%B1%D9%85%D9%8A%D8%B2%20%C2%B7%20%D8%A7%D9%84%D8%AA%D8%B4%D9%83%D9%8A%D9%84%3C/text%3E%0A%20%20%3Ctext%20x%3D%22140%22%20y%3D%22365%22%20text-anchor%3D%22middle%22%20fill%3D%22%23a78bfa%22%20fill-opacity%3D%220.24%22%20font-family%3D%22Amiri%2C%20serif%22%20font-size%3D%22240%22%3E%D8%B6%3C/text%3E%0A%3C/svg%3E" />
+  <title>اليوم العالمي للغة العربية | من جمال الحرف إلى ذكاء المعالجة — إعداد غالية المالكي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Aref+Ruqaa:wght@400;700&family=Cairo:wght@400;600;700;800;900&family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-void: #0b081a;
+      --bg-indigo: #151030;
+      --bg-card: rgba(26, 20, 58, 0.78);
+      --bg-card-elevated: rgba(38, 29, 82, 0.9);
+      --bg-input: rgba(12, 9, 28, 0.92);
+      --border-lavender: rgba(196, 181, 253, 0.24);
+      --border-lavender-bright: rgba(167, 139, 250, 0.65);
+      --text-pearl: #fcfaff;
+      --text-lavender: #e4ddff;
+      --text-muted: #b0a6cf;
+      --lavender-main: #a78bfa;
+      --lavender-light: #e9d5ff;
+      --lavender-glow: #c4b5fd;
+      --gold-soft: #f5d08a;
+      --accent-mint: #6ee7b7;
+      --radius-xl: 30px;
+      --radius-lg: 22px;
+      --radius-md: 15px;
+      --shadow-lab: 0 14px 44px rgba(7, 4, 20, 0.6), 0 0 32px rgba(167, 139, 250, 0.14);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: 'IBM Plex Sans Arabic', 'Tajawal', sans-serif;
+      direction: rtl;
+      text-align: right;
+      min-height: 100vh;
+      color: var(--text-pearl);
+      background-color: var(--bg-void);
+      background-image:
+        radial-gradient(circle at 15% 12%, rgba(167, 139, 250, 0.22) 0%, transparent 42%),
+        radial-gradient(circle at 85% 16%, rgba(245, 208, 138, 0.11) 0%, transparent 36%),
+        radial-gradient(circle at 50% 88%, rgba(109, 40, 217, 0.24) 0%, transparent 54%),
+        linear-gradient(165deg, #090615 0%, #140f2e 50%, #1d1642 100%);
+      line-height: 1.75;
+      overflow-x: hidden;
+    }
+
+    .cyber-grid {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      background-image:
+        linear-gradient(to right, rgba(196, 181, 253, 0.045) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(196, 181, 253, 0.045) 1px, transparent 1px);
+      background-size: 46px 46px;
+      mask-image: radial-gradient(circle at 50% 35%, black 38%, transparent 90%);
+    }
+
+    .ambient-glyphs {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+      opacity: 0.055;
+      user-select: none;
+    }
+
+    .ambient-glyph {
+      position: absolute;
+      font-family: 'Amiri', serif;
+      font-size: clamp(5.2rem, 11vw, 9.8rem);
+      color: var(--lavender-glow);
+      animation: drift 16s ease-in-out infinite;
+    }
+
+    .ambient-glyph:nth-child(1) { top: 6%; right: 5%; animation-delay: 0s; }
+    .ambient-glyph:nth-child(2) { top: 34%; left: 4%; animation-delay: -4s; }
+    .ambient-glyph:nth-child(3) { top: 64%; right: 7%; animation-delay: -8s; }
+    .ambient-glyph:nth-child(4) { top: 84%; left: 9%; animation-delay: -12s; }
+
+    @keyframes drift {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-12px); }
+    }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* شريط التنقل العلوي */
+    .top-nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      background: rgba(11, 8, 26, 0.86);
+      border-bottom: 1px solid var(--border-lavender);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 11px 20px;
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    .brand-mark {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text-pearl);
+      font-weight: 700;
+      font-size: 0.94rem;
+      white-space: nowrap;
+    }
+
+    .brand-badge {
+      width: 36px;
+      height: 36px;
+      border-radius: 11px;
+      display: grid;
+      place-items: center;
+      font-family: 'Amiri', serif;
+      font-size: 1.35rem;
+      color: #130b29;
+      background: linear-gradient(135deg, var(--lavender-light), var(--lavender-main));
+      box-shadow: 0 0 18px rgba(167, 139, 250, 0.45);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .nav-links::-webkit-scrollbar {
+      display: none;
+    }
+
+    .nav-link {
+      text-decoration: none;
+      color: var(--text-muted);
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 6px 11px;
+      border-radius: 999px;
+      white-space: nowrap;
+      border: 1px solid transparent;
+      transition: all 0.22s ease;
+    }
+
+    .nav-link:hover,
+    .nav-link.active {
+      color: var(--text-pearl);
+      background: rgba(167, 139, 250, 0.18);
+      border-color: rgba(196, 181, 253, 0.42);
+    }
+
+    /* واجهة البداية الاحتفالية */
+    .hero {
+      padding: 54px 0 38px;
+      text-align: center;
+    }
+
+    .hero-panel {
+      background: linear-gradient(150deg, rgba(32, 24, 72, 0.9), rgba(14, 10, 34, 0.95));
+      border: 1px solid rgba(196, 181, 253, 0.34);
+      border-radius: var(--radius-xl);
+      padding: clamp(32px, 5.5vw, 56px) clamp(20px, 5vw, 48px);
+      box-shadow: var(--shadow-lab);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-panel::before {
+      content: "";
+      position: absolute;
+      top: -90px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 400px;
+      height: 200px;
+      background: radial-gradient(circle, rgba(167, 139, 250, 0.28), transparent 72%);
+      pointer-events: none;
+    }
+
+    .celebration-ribbon {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--gold-soft);
+      background: rgba(245, 208, 138, 0.1);
+      border: 1px solid rgba(245, 208, 138, 0.32);
+      padding: 6px 16px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+
+    .hero-title {
+      font-family: 'Cairo', 'Tajawal', sans-serif;
+      font-size: clamp(1.85rem, 4.6vw, 3rem);
+      font-weight: 900;
+      line-height: 1.28;
+      color: var(--text-pearl);
+      margin-bottom: 14px;
+    }
+
+    .hero-subtitle {
+      font-size: clamp(1.04rem, 2.1vw, 1.26rem);
+      color: var(--text-lavender);
+      font-weight: 500;
+      max-width: 750px;
+      margin: 0 auto 20px;
+    }
+
+    .hero-badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 26px;
+    }
+
+    .meta-chip {
+      font-size: 0.86rem;
+      color: var(--text-lavender);
+      background: rgba(167, 139, 250, 0.13);
+      border: 1px solid rgba(196, 181, 253, 0.28);
+      padding: 6px 14px;
+      border-radius: 12px;
+    }
+
+    .meta-chip strong {
+      color: var(--lavender-glow);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: linear-gradient(135deg, var(--lavender-light), var(--lavender-main));
+      color: #130b29;
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 800;
+      text-decoration: none;
+      border: none;
+      border-radius: 14px;
+      padding: 13px 28px;
+      cursor: pointer;
+      box-shadow: 0 8px 24px rgba(167, 139, 250, 0.36);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(167, 139, 250, 0.48);
+      filter: brightness(1.04);
+    }
+
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background: rgba(31, 24, 71, 0.88);
+      color: var(--lavender-light);
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid var(--border-lavender);
+      border-radius: 12px;
+      padding: 9px 16px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .btn-ghost:hover {
+      background: rgba(54, 42, 118, 0.95);
+      border-color: var(--border-lavender-bright);
+      color: var(--text-pearl);
+    }
+
+    /* بطاقة الفكرة التكميلية وبطاقة الاحتفاء */
+    .celebration-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+
+    .strip-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-lavender);
+      border-radius: var(--radius-lg);
+      padding: 20px 22px;
+      backdrop-filter: blur(14px);
+      box-shadow: var(--shadow-lab);
+    }
+
+    .strip-kicker {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--gold-soft);
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    .strip-title {
+      font-family: 'Cairo', sans-serif;
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--text-pearl);
+      margin-bottom: 6px;
+    }
+
+    .strip-text {
+      font-size: 0.92rem;
+      color: var(--text-lavender);
+    }
+
+    /* الأقسام */
+    .lab-section {
+      padding: 40px 0;
+      scroll-margin-top: 72px;
+    }
+
+    .section-head {
+      margin-bottom: 18px;
+    }
+
+    .section-tag {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--lavender-glow);
+      background: rgba(167, 139, 250, 0.14);
+      border: 1px solid rgba(196, 181, 253, 0.3);
+      padding: 3px 12px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    .section-title {
+      font-family: 'Cairo', 'Tajawal', sans-serif;
+      font-size: clamp(1.4rem, 2.8vw, 1.9rem);
+      font-weight: 800;
+      color: var(--text-pearl);
+      margin-bottom: 6px;
+    }
+
+    .section-desc {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      max-width: 800px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-lavender);
+      border-radius: var(--radius-lg);
+      padding: clamp(18px, 3vw, 28px);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      box-shadow: var(--shadow-lab);
+    }
+
+    .note-box {
+      margin-top: 16px;
+      padding: 13px 16px;
+      border-radius: var(--radius-md);
+      background: rgba(167, 139, 250, 0.11);
+      border-right: 4px solid var(--lavender-main);
+      color: var(--text-lavender);
+      font-size: 0.92rem;
+    }
+
+    .live-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.74rem;
+      color: var(--accent-mint);
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(110, 231, 183, 0.32);
+      padding: 3px 10px;
+      border-radius: 999px;
+      direction: ltr;
+    }
+
+    /* القسم الأول: استوديو الحروف */
+    .custom-input-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+      padding: 12px 14px;
+      border-radius: var(--radius-md);
+      background: rgba(12, 9, 28, 0.72);
+      border: 1px solid rgba(196, 181, 253, 0.18);
+    }
+
+    .custom-char-box {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .input-field,
+    .select-field {
+      background: var(--bg-input);
+      color: var(--text-pearl);
+      border: 1px solid var(--border-lavender);
+      border-radius: 12px;
+      padding: 10px 14px;
+      font-family: 'IBM Plex Sans Arabic', 'Tajawal', sans-serif;
+      font-size: 0.98rem;
+      outline: none;
+      transition: border-color 0.2s ease;
+    }
+
+    .input-field:focus,
+    .select-field:focus {
+      border-color: var(--border-lavender-bright);
+    }
+
+    .char-box-sm {
+      width: 82px;
+      text-align: center;
+      font-family: 'Amiri', 'Tajawal', serif;
+      font-size: 1.65rem;
+      font-weight: 700;
+      padding: 6px 10px;
+    }
+
+    .alphabet-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(46px, 1fr));
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .letter-tile {
+      font-family: 'Amiri', 'Tajawal', serif;
+      font-size: 1.48rem;
+      font-weight: 700;
+      height: 46px;
+      border-radius: 12px;
+      border: 1px solid var(--border-lavender);
+      background: rgba(14, 11, 33, 0.88);
+      color: var(--text-pearl);
+      cursor: pointer;
+      transition: all 0.18s ease;
+      display: grid;
+      place-items: center;
+    }
+
+    .letter-tile:hover {
+      border-color: var(--lavender-glow);
+      background: rgba(45, 34, 96, 0.92);
+      transform: translateY(-2px);
+    }
+
+    .letter-tile.active {
+      background: linear-gradient(135deg, var(--lavender-light), var(--lavender-main));
+      color: #130b29;
+      border-color: transparent;
+      box-shadow: 0 0 18px rgba(167, 139, 250, 0.42);
+    }
+
+    .studio-showcase {
+      display: grid;
+      grid-template-columns: minmax(225px, 300px) 1fr;
+      gap: 20px;
+      align-items: stretch;
+    }
+
+    .glyph-spotlight {
+      background: rgba(10, 8, 23, 0.9);
+      border: 1px solid rgba(196, 181, 253, 0.3);
+      border-radius: var(--radius-md);
+      padding: 22px 16px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 220px;
+    }
+
+    .big-glyph {
+      font-size: 5.4rem;
+      line-height: 1.15;
+      color: var(--text-pearl);
+      text-shadow: 0 0 28px rgba(196, 181, 253, 0.36);
+      margin-bottom: 8px;
+    }
+
+    .glyph-name {
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--lavender-glow);
+    }
+
+    .glyph-meta {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+      direction: ltr;
+    }
+
+    .font-switcher-box {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .control-label {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--text-lavender);
+      margin-bottom: 8px;
+    }
+
+    .font-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .font-pill {
+      padding: 7px 13px;
+      border-radius: 10px;
+      border: 1px solid var(--border-lavender);
+      background: rgba(13, 10, 30, 0.88);
+      color: var(--text-muted);
+      font-family: 'IBM Plex Sans Arabic', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .font-pill.active,
+    .font-pill:hover {
+      color: var(--text-pearl);
+      border-color: var(--lavender-glow);
+      background: rgba(167, 139, 250, 0.2);
+    }
+
+    .multi-font-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(112px, 1fr));
+      gap: 10px;
+    }
+
+    .mini-font-card {
+      background: rgba(11, 8, 25, 0.84);
+      border: 1px solid rgba(196, 181, 253, 0.18);
+      border-radius: 12px;
+      padding: 10px 8px;
+      text-align: center;
+      cursor: pointer;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .mini-font-card:hover {
+      border-color: var(--lavender-glow);
+      transform: translateY(-2px);
+    }
+
+    .mini-font-glyph {
+      font-size: 2.05rem;
+      line-height: 1.25;
+      color: var(--text-pearl);
+    }
+
+    .mini-font-caption {
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    /* القسم الثاني: رحلة الحرف داخل الكلمة */
+    .journey-controls {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .forms-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+
+    .form-box {
+      background: rgba(11, 8, 25, 0.88);
+      border: 1px solid var(--border-lavender);
+      border-radius: var(--radius-md);
+      padding: 18px 14px;
+      text-align: center;
+      transition: border-color 0.22s ease, transform 0.22s ease;
+    }
+
+    .form-box:hover {
+      border-color: var(--lavender-glow);
+      transform: translateY(-2px);
+    }
+
+    .form-pos {
+      font-size: 0.84rem;
+      color: var(--lavender-glow);
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .form-glyph {
+      font-family: 'Amiri', 'Noto Naskh Arabic', serif;
+      font-size: 3.1rem;
+      line-height: 1.3;
+      color: var(--text-pearl);
+      margin-bottom: 8px;
+    }
+
+    .form-example {
+      font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+      font-size: 1.45rem;
+      color: var(--text-lavender);
+      font-weight: 600;
+    }
+
+    .form-example-sub {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-top: 3px;
+    }
+
+    .custom-word-analyzer {
+      margin-top: 14px;
+      padding: 16px;
+      border-radius: var(--radius-md);
+      background: rgba(12, 9, 28, 0.82);
+      border: 1px solid rgba(196, 181, 253, 0.24);
+    }
+
+    .word-tokens-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .token-pill {
+      padding: 8px 12px;
+      border-radius: 11px;
+      background: rgba(29, 22, 66, 0.9);
+      border: 1px solid rgba(196, 181, 253, 0.25);
+      text-align: center;
+      min-width: 78px;
+    }
+
+    .token-pill.matched {
+      border-color: var(--accent-mint);
+      background: rgba(16, 185, 129, 0.14);
+    }
+
+    .token-char {
+      font-family: 'Amiri', serif;
+      font-size: 1.65rem;
+      font-weight: 700;
+      color: var(--text-pearl);
+      line-height: 1.2;
+    }
+
+    .token-role {
+      font-size: 0.72rem;
+      color: var(--text-lavender);
+      margin-top: 2px;
+    }
+
+    .word-chain-box {
+      margin-top: 14px;
+      background: rgba(13, 10, 31, 0.8);
+      border: 1px solid rgba(196, 181, 253, 0.22);
+      border-radius: var(--radius-md);
+      padding: 14px 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .chain-words {
+      font-family: 'Amiri', 'Noto Naskh Arabic', serif;
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--text-pearl);
+    }
+
+    /* القسم الثالث: مختبر الخطوط الحاسوبية */
+    .controls-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      margin: 16px 0 20px;
+    }
+
+    .control-group {
+      background: rgba(11, 8, 25, 0.82);
+      border: 1px solid rgba(196, 181, 253, 0.2);
+      border-radius: 14px;
+      padding: 12px 14px;
+    }
+
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--lavender-main);
+      cursor: pointer;
+    }
+
+    .live-preview-box {
+      background: rgba(9, 7, 21, 0.94);
+      border: 1px solid rgba(196, 181, 253, 0.34);
+      border-radius: var(--radius-md);
+      padding: 24px 20px;
+      min-height: 120px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      margin-bottom: 18px;
+      word-break: break-word;
+    }
+
+    .comparison-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+    }
+
+    .compare-item {
+      background: rgba(11, 8, 25, 0.84);
+      border: 1px solid rgba(196, 181, 253, 0.18);
+      border-radius: 14px;
+      padding: 14px;
+    }
+
+    .compare-font-tag {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--lavender-glow);
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    .compare-sample {
+      font-size: 1.32rem;
+      color: var(--text-pearl);
+      line-height: 1.55;
+      word-break: break-word;
+    }
+
+    /* القسم الرابع: كيف يفهم الجهاز الحرف؟ */
+    .encoding-input-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+
+    .sample-char-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .sample-chip {
+      padding: 6px 11px;
+      border-radius: 9px;
+      border: 1px solid var(--border-lavender);
+      background: rgba(13, 10, 30, 0.9);
+      color: var(--text-lavender);
+      font-family: 'Amiri', 'Tajawal', serif;
+      font-size: 1.15rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .sample-chip:hover {
+      border-color: var(--lavender-glow);
+      background: rgba(167, 139, 250, 0.2);
+    }
+
+    .encoding-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(205px, 1fr));
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+
+    .enc-card {
+      background: rgba(11, 8, 25, 0.88);
+      border: 1px solid var(--border-lavender);
+      border-radius: var(--radius-md);
+      padding: 15px;
+    }
+
+    .enc-label {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    .enc-val {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--lavender-glow);
+      direction: ltr;
+      text-align: left;
+      unicode-bidi: isolate;
+      word-break: break-all;
+    }
+
+    .enc-val.arabic-val {
+      font-family: 'Amiri', 'Tajawal', serif;
+      direction: rtl;
+      text-align: right;
+      font-size: 1.65rem;
+      font-weight: 700;
+      color: var(--text-pearl);
+    }
+
+    .seq-table-wrap {
+      margin-top: 12px;
+      overflow-x: auto;
+      border-radius: var(--radius-md);
+      border: 1px solid rgba(196, 181, 253, 0.2);
+      background: rgba(10, 8, 23, 0.82);
+    }
+
+    table.code-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+    }
+
+    table.code-table th,
+    table.code-table td {
+      padding: 9px 12px;
+      border-bottom: 1px solid rgba(196, 181, 253, 0.12);
+      text-align: right;
+    }
+
+    table.code-table th {
+      color: var(--lavender-glow);
+      background: rgba(167, 139, 250, 0.1);
+      font-weight: 700;
+    }
+
+    .mono-ltr {
+      font-family: 'IBM Plex Mono', monospace;
+      direction: ltr;
+      text-align: left;
+      unicode-bidi: isolate;
+      color: var(--text-lavender);
+    }
+
+    .error-msg {
+      color: #fda4af;
+      background: rgba(244, 63, 94, 0.12);
+      border: 1px solid rgba(251, 113, 133, 0.35);
+      padding: 10px 14px;
+      border-radius: 12px;
+      font-size: 0.9rem;
+      margin-bottom: 14px;
+      display: none;
+    }
+
+    .error-msg.visible {
+      display: block;
+    }
+
+    /* القسم الخامس: الحرف والتشكيل */
+    .diacritics-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin: 14px 0 18px;
+      align-items: center;
+    }
+
+    .mark-btn {
+      padding: 8px 13px;
+      border-radius: 11px;
+      border: 1px solid var(--border-lavender);
+      background: rgba(13, 10, 30, 0.9);
+      color: var(--text-lavender);
+      font-family: 'Tajawal', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .mark-btn:hover {
+      border-color: var(--lavender-glow);
+      background: rgba(167, 139, 250, 0.2);
+      color: var(--text-pearl);
+    }
+
+    .side-by-side {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-bottom: 14px;
+    }
+
+    .state-panel {
+      background: rgba(11, 8, 25, 0.88);
+      border: 1px solid var(--border-lavender);
+      border-radius: var(--radius-md);
+      padding: 18px 16px;
+      text-align: center;
+    }
+
+    .state-tag {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--lavender-glow);
+      margin-bottom: 8px;
+    }
+
+    .state-word {
+      font-family: 'Amiri', 'Noto Naskh Arabic', serif;
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: var(--text-pearl);
+      min-height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      word-break: break-word;
+    }
+
+    /* القسم السادس: ذاكرة الحرف الرقمية */
+    .memory-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .memory-tile {
+      text-align: right;
+      background: rgba(11, 8, 25, 0.86);
+      border: 1px solid var(--border-lavender);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      color: var(--text-pearl);
+      font-family: inherit;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .memory-tile:hover {
+      border-color: var(--lavender-glow);
+      background: var(--bg-card-elevated);
+      transform: translateY(-2px);
+    }
+
+    .memory-tile.active {
+      border-color: var(--lavender-glow);
+      background: rgba(167, 139, 250, 0.18);
+      box-shadow: 0 0 22px rgba(167, 139, 250, 0.2);
+    }
+
+    .memory-icon {
+      font-size: 1.25rem;
+      color: var(--lavender-glow);
+    }
+
+    .memory-tile-title {
+      font-size: 1rem;
+      font-weight: 700;
+    }
+
+    .memory-tile-hint {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .memory-detail-box {
+      background: rgba(10, 8, 23, 0.92);
+      border: 1px solid rgba(196, 181, 253, 0.34);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+    }
+
+    .memory-detail-box h3 {
+      font-size: 1.1rem;
+      color: var(--lavender-glow);
+      margin-bottom: 6px;
+    }
+
+    .memory-detail-box p {
+      color: var(--text-lavender);
+      font-size: 0.96rem;
+    }
+
+    /* التفاعل النهائي */
+    .final-section {
+      padding: 46px 0 74px;
+    }
+
+    .final-card {
+      text-align: center;
+      background: linear-gradient(150deg, rgba(31, 23, 71, 0.92), rgba(11, 8, 25, 0.96));
+      border: 1px solid rgba(196, 181, 253, 0.36);
+      border-radius: var(--radius-xl);
+      padding: clamp(32px, 5vw, 52px) clamp(20px, 5vw, 44px);
+      box-shadow: var(--shadow-lab);
+    }
+
+    .final-quote {
+      font-family: 'Amiri', 'Cairo', serif;
+      font-size: clamp(1.42rem, 3.1vw, 2.1rem);
+      font-weight: 700;
+      line-height: 1.55;
+      color: var(--text-pearl);
+      max-width: 820px;
+      margin: 0 auto 24px;
+    }
+
+    .signature-box {
+      display: inline-block;
+      padding: 15px 28px;
+      border-radius: 18px;
+      background: rgba(167, 139, 250, 0.13);
+      border: 1px solid rgba(196, 181, 253, 0.3);
+    }
+
+    .sig-name {
+      font-size: 1.18rem;
+      font-weight: 800;
+      color: var(--lavender-glow);
+    }
+
+    .sig-project {
+      font-size: 0.92rem;
+      color: var(--text-lavender);
+      margin-top: 3px;
+    }
+
+    .sig-sub {
+      font-size: 0.82rem;
+      color: var(--gold-soft);
+      margin-top: 4px;
+    }
+
+    @media (max-width: 820px) {
+      .studio-showcase {
+        grid-template-columns: 1fr;
+      }
+      .forms-grid {
+        grid-template-columns: 1fr;
+      }
+      .side-by-side {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .nav-inner {
+        flex-wrap: wrap;
+      }
+      .alphabet-grid {
+        grid-template-columns: repeat(auto-fill, minmax(40px, 1fr));
+        gap: 6px;
+      }
+      .letter-tile {
+        height: 42px;
+        font-size: 1.3rem;
+      }
+      .big-glyph {
+        font-size: 4.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="cyber-grid" aria-hidden="true"></div>
+  <div class="ambient-glyphs" aria-hidden="true">
+    <span class="ambient-glyph">ض</span>
+    <span class="ambient-glyph">ع</span>
+    <span class="ambient-glyph">م</span>
+    <span class="ambient-glyph">ح</span>
+  </div>
+
+  <nav class="top-nav" aria-label="أقسام المختبر">
+    <div class="nav-inner">
+      <a href="#top" class="brand-mark">
+        <span class="brand-badge">ض</span>
+        <span>مستقبل الحرف العربي الرقمي</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#studio" class="nav-link active">١. استوديو الحروف</a>
+        <a href="#journey" class="nav-link">٢. رحلة الحرف</a>
+        <a href="#fonts-lab" class="nav-link">٣. الخطوط الحاسوبية</a>
+        <a href="#encoding" class="nav-link">٤. الترميز الرقمي</a>
+        <a href="#diacritics" class="nav-link">٥. الحرف والتشكيل</a>
+        <a href="#memory" class="nav-link">٦. ذاكرة الحرف</a>
+        <a href="#closing" class="nav-link">الختام</a>
+      </div>
+    </div>
+  </nav>
+
+  <main id="top" class="container">
+
+    <!-- واجهة البداية الاحتفالية -->
+    <header class="hero">
+      <div class="hero-panel">
+        <div class="celebration-ribbon">احتفاءً باليوم العالمي للغة العربية</div>
+        <h1 class="hero-title">مرحبًا بك في مستقبل الحرف العربي الرقمي</h1>
+        <p class="hero-subtitle">اكتشف كيف ينتقل الحرف العربي من صورته المكتوبة إلى عالم المعالجة الرقمية</p>
+        <div class="hero-badge-row">
+          <span class="meta-chip">المحور: <strong>من جمال الحرف إلى ذكاء المعالجة</strong></span>
+          <span class="meta-chip"><strong>إعداد غالية المالكي</strong></span>
+        </div>
+        <div class="hero-actions">
+          <a href="#studio" class="btn-primary">ابدأ استكشاف الحروف</a>
+          <a href="#encoding" class="btn-ghost">جرّب الترميز الرقمي مباشرة</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- بطاقة التجربة التفاعلية -->
+    <section aria-label="رؤية التجربة التفاعلية" class="celebration-strip">
+      <article class="strip-card">
+        <span class="strip-kicker">تجربة تفاعلية حية</span>
+        <h2 class="strip-title">استكشف الحرف العربي بيدك</h2>
+        <p class="strip-text">مساحة تفاعلية تتيح لك اختبار تحوّل الحرف العربي بين الرسم والخط والاتصال والترميز الرقمي في ثوانٍ وبأسلوب مباشر. فالحرف الذي نراه على الشاشة ليس مجرد رسم، بل له تمثيل رقمي، وتتأثر طريقة عرضه بقواعد الخط واتصال الحروف.</p>
+      </article>
+    </section>
+
+    <!-- القسم الأول: استوديو الحروف -->
+    <section id="studio" class="lab-section">
+      <div class="section-head">
+        <span class="section-tag">القسم الأول</span>
+        <h2 class="section-title">استوديو الحروف</h2>
+        <p class="section-desc">اختر أي حرف من الشبكة أو اكتب أي حرف عربي (بما في ذلك الهمزات والتاء المربوطة والألف المقصورة) ليتجاوب معه الاستوديو فورًا عبر مختلف الخطوط.</p>
+      </div>
+
+      <div class="card">
+        <div class="custom-input-row">
+          <div class="custom-char-box">
+            <label for="studioFreeCharInput" class="control-label" style="margin:0;">اكتب أي حرف أو رمز عربي:</label>
+            <input
+              type="text"
+              id="studioFreeCharInput"
+              class="input-field char-box-sm"
+              placeholder="ئـ"
+              maxlength="4"
+              aria-label="كتابة أي حرف عربي في الاستوديو"
+            />
+            <button type="button" class="btn-ghost" id="resetStudioDefaultBtn">العودة إلى (ع)</button>
+          </div>
+          <span class="live-badge">AUTO-GLYPH ENGINE</span>
+        </div>
+
+        <div class="alphabet-grid" id="alphabetGrid" role="group" aria-label="الحروف العربية الثمانية والعشرون"></div>
+
+        <div class="studio-showcase">
+          <div class="glyph-spotlight">
+            <div class="big-glyph" id="studioBigGlyph">ع</div>
+            <div class="glyph-name" id="studioLetterName">العين</div>
+            <div class="glyph-meta" id="studioLetterCode">U+0639 · UTF-8: D8 B9</div>
+          </div>
+
+          <div class="font-switcher-box">
+            <div>
+              <p class="control-label">اختر خطًا لعرض الحرف المكبّر:</p>
+              <div class="font-pills" id="studioFontPills"></div>
+            </div>
+
+            <div>
+              <p class="control-label">مقارنة فورية للحرف عبر الخطوط المتاحة (انقر لاختيار الخط):</p>
+              <div class="multi-font-strip" id="studioCompareStrip"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="note-box">
+          <strong>ملاحظة طباعية:</strong> اختلاف الخط يغيّر المظهر الطباعي للحرف (من حيث السماكة، والانحناءات، والنسب الهندسية، وزوايا القلم) مع بقاء الحرف نفسه بهويته اللغوية ورمزه الموحد.
+        </div>
+      </div>
+    </section>
+
+    <!-- القسم الثاني: رحلة الحرف داخل الكلمة -->
+    <section id="journey" class="lab-section">
+      <div class="section-head">
+        <span class="section-tag">القسم الثاني</span>
+        <h2 class="section-title">رحلة الحرف داخل الكلمة</h2>
+        <p class="section-desc">اكتب أي حرف عربي ليولّد المحرك أشكاله الصحيحة بحسب موقعه وقواعد اتصاله، كما يمكنك إدخال أي كلمة لتحليل مواضع حروفها تلقائيًا.</p>
+      </div>
+
+      <div class="card">
+        <div class="journey-controls">
+          <div>
+            <label for="journeyFreeCharInput" class="control-label">اكتب أي حرف عربي (أو اختر من القائمة):</label>
+            <div style="display:flex; gap:8px; align-items:center;">
+              <input
+                type="text"
+                id="journeyFreeCharInput"
+                class="input-field char-box-sm"
+                value="ع"
+                maxlength="4"
+                aria-label="إدخال حرف لرحلة الكلمة"
+              />
+              <select id="journeyLetterSelect" class="select-field" aria-label="اختيار حرف لرحلة الكلمة"></select>
+            </div>
+          </div>
+
+          <div>
+            <label for="journeyWordInput" class="control-label">اختبر كلمة عربية لتحليل اتصال حروفها:</label>
+            <input
+              type="text"
+              id="journeyWordInput"
+              class="input-field"
+              value="مَعْلَم"
+              placeholder="اكتب أي كلمة عربية مثل: مدرسة، سماء، كتاب..."
+            />
+          </div>
+        </div>
+
+        <div class="forms-grid">
+          <div class="form-box">
+            <div class="form-pos">في بداية الكلمة</div>
+            <div class="form-glyph" id="posInitialGlyph">عـ</div>
+            <div class="form-example" id="posInitialExample">عَلَم</div>
+            <div class="form-example-sub" id="posInitialNote">متصل بما بعده</div>
+          </div>
+
+          <div class="form-box">
+            <div class="form-pos">في وسط الكلمة</div>
+            <div class="form-glyph" id="posMedialGlyph">ـعـ</div>
+            <div class="form-example" id="posMedialExample">مَعْلَم</div>
+            <div class="form-example-sub" id="posMedialNote">متصل بما قبله وما بعده</div>
+          </div>
+
+          <div class="form-box">
+            <div class="form-pos">في نهاية الكلمة</div>
+            <div class="form-glyph" id="posFinalGlyph">ـع</div>
+            <div class="form-example" id="posFinalExample">سَمِعَ</div>
+            <div class="form-example-sub" id="posFinalNote">متصل بما قبله</div>
+          </div>
+        </div>
+
+        <div class="custom-word-analyzer">
+          <div class="control-label" style="margin-bottom:4px;">
+            <span id="analyzedWordTitle">تحليل مواضع حروف الكلمة: مَعْلَم</span>
+            <span id="analyzedWordSummary" style="color:var(--accent-mint); font-size:0.8rem;"></span>
+          </div>
+          <div class="word-tokens-wrap" id="wordTokensWrap"></div>
+        </div>
+
+        <div class="word-chain-box">
+          <div>
+            <span class="control-label" style="margin-bottom:2px;" id="chainRuleLabel">أمثلة حرف (العين):</span>
+            <div class="chain-words" id="chainWordsDisplay">عَلَم – مَعْلَم – سَمِعَ</div>
+          </div>
+          <p class="section-desc" style="max-width: 530px; font-size: 0.89rem;">
+            اتصال الحروف وتغير أشكالها سمة في الكتابة العربية، لكن بعض الحروف لا تتصل بما بعدها (مثل: ا، أ، إ، آ، د، ذ، ر، ز، و، ؤ)، كما أن صور الحروف ليست أربعة أشكال متصلة دائمًا؛ فبعضها لا يبدأ به الكلام أو لا يتصل من جهتين أو يأتي مفردًا، لذلك يختبر المحرك حالة كل حرف قبل عرضه.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- القسم الثالث: مختبر الخطوط الحاسوبية -->
+    <section id="fonts-lab" class="lab-section">
+      <div class="section-head">
+        <span class="section-tag">القسم الثالث</span>
+        <h2 class="section-title">مختبر الخطوط الحاسوبية</h2>
+        <p class="section-desc">اكتب أي نص عربي وتحكّم في نوع الخط وحجمه ووزنه، ثم قارن ظهوره في عدة خطوط حاسوبية في الوقت نفسه.</p>
+      </div>
+
+      <div class="card">
+        <label for="fontLabTextInput" class="control-label">اكتب نصًا عربيًا للتجربة:</label>
+        <input
+          type="text"
+          id="fontLabTextInput"
+          class="input-field"
+          value="الحرف العربي يجمع بين أصالة الشكل ودقة التمثيل الرقمي"
+          placeholder="اكتب نصًا عربيًا هنا..."
+        />
+
+        <div class="controls-grid">
+          <div class="control-group">
+            <label for="fontLabFamily" class="control-label"><span>نوع الخط</span></label>
+            <select id="fontLabFamily" class="select-field">
+              <option value="'IBM Plex Sans Arabic', sans-serif" selected>آي بي إم بلكس عربي (IBM Plex Sans Arabic)</option>
+              <option value="'Tajawal', sans-serif">تجوال (Tajawal)</option>
+              <option value="'Cairo', sans-serif">كايرو (Cairo)</option>
+              <option value="'Noto Naskh Arabic', serif">نوتو نسخ عربي (Noto Naskh Arabic)</option>
+              <option value="'Amiri', serif">أميري (Amiri)</option>
+              <option value="'Aref Ruqaa', serif">عارف رقعة (Aref Ruqaa)</option>
+            </select>
+          </div>
+
+          <div class="control-group">
+            <label for="fontLabSize" class="control-label">
+              <span>حجم الخط</span>
+              <span id="fontSizeValue">30px</span>
+            </label>
+            <input type="range" id="fontLabSize" min="18" max="54" value="30" />
+          </div>
+
+          <div class="control-group">
+            <label for="fontLabWeight" class="control-label">
+              <span>وزن الخط</span>
+              <span id="fontWeightValue">600</span>
+            </label>
+            <input type="range" id="fontLabWeight" min="400" max="800" step="100" value="600" />
+          </div>
+        </div>
+
+        <div class="live-preview-box" id="fontLabPreview">
+          الحرف العربي يجمع بين أصالة الشكل ودقة التمثيل الرقمي
+        </div>
+
+        <p class="control-label">مقارنة النص نفسه عبر خطوط عربية متعددة:</p>
+        <div class="comparison-grid" id="fontComparisonGrid"></div>
+
+        <div class="note-box">
+          تعتمد الخطوط الحاسوبية الحديثة (مثل OpenType) على قواعد تشكيل الحروف ومواضع التشكيل لربط الرموز الرقمية بأشكالها المناسبة، ومع أنها تساعد في تحسين عرض الحروف، فإن النتيجة الفعلية قد تختلف بحسب خصائص الخط ومحرك العرض (Shaping Engine) في المتصفح أو النظام.
+        </div>
+      </div>
+    </section>
+
+    <!-- القسم الرابع: كيف يفهم الجهاز الحرف؟ -->
+    <section id="encoding" class="lab-section">
+      <div class="section-head">
+        <span class="section-tag">القسم الرابع</span>
+        <h2 class="section-title">كيف يفهم الجهاز الحرف؟</h2>
+        <p class="section-desc">أدخل أي حرف أو كلمة عربية ليحسب المتصفح برمجيًا نقطة Unicode الفعلية وبايتات UTF-8 والتمثيل الثنائي دون أي قيم ثابتة أو عشوائية.</p>
+      </div>
+
+      <div class="card">
+        <div class="encoding-input-wrap">
+          <label for="encodingCharInput" class="control-label" style="margin:0;">أدخل حرفًا أو نصًا عربيًا:</label>
+          <input
+            type="text"
+            id="encodingCharInput"
+            class="input-field"
+            style="max-width: 240px; font-family: 'Amiri', 'Tajawal', serif; font-size: 1.4rem; font-weight: 700;"
+            value="ض"
+            aria-label="إدخال حرف أو نص عربي لمعرفة ترميزه"
+          />
+          <div class="sample-char-btns" id="encodingSamples"></div>
+        </div>
+
+        <div id="encodingError" class="error-msg" role="alert"></div>
+
+        <div class="encoding-grid">
+          <div class="enc-card">
+            <span class="enc-label">المحرف الأول / المدخل</span>
+            <div class="enc-val arabic-val" id="encCharOut">ض</div>
+          </div>
+
+          <div class="enc-card">
+            <span class="enc-label">اسم المحرف</span>
+            <div class="enc-val arabic-val" id="encNameOut" style="font-size: 1.22rem;">الضاد</div>
+          </div>
+
+          <div class="enc-card">
+            <span class="enc-label">قيمة Unicode (نقطة الشفرة)</span>
+            <div class="enc-val" id="encUnicodeOut">U+0636</div>
+          </div>
+
+          <div class="enc-card">
+            <span class="enc-label">تمثيل UTF-8 بالبايتات الست عشرية</span>
+            <div class="enc-val" id="encUtf8Out">D8 B6</div>
+          </div>
+        </div>
+
+        <div class="seq-table-wrap" id="encodingSeqWrap">
+          <table class="code-table" aria-label="تفصيل ترميز كل محرف في المدخل">
+            <thead>
+              <tr>
+                <th>المحرف</th>
+                <th>الاسم</th>
+                <th>Unicode</th>
+                <th>UTF-8 (Hex)</th>
+                <th>Binary (8-bit)</th>
+              </tr>
+            </thead>
+            <tbody id="encodingSeqBody"></tbody>
+          </table>
+        </div>
+
+        <div class="note-box">
+          <strong>الفرق بين Unicode وUTF-8:</strong> يحدّد <strong>Unicode</strong> هوية المحرف بنقطة شفرة فريدة (مثل U+0636 للضاد)، بينما يُعدّ <strong>UTF-8</strong> إحدى طرق ترميز هذه النقاط إلى سلاسل من البايتات الثنائية القابلة للتخزين والنقل في الملفات والشبكات.
+        </div>
+      </div>
+    </section>
+
+    <!-- القسم الخامس: الحرف والتشكيل -->
+    <section id="diacritics" class="lab-section">
+      <div class="section-head">
+        <span class="section-tag">القسم الخامس</span>
+        <h2 class="section-title">الحرف والتشكيل</h2>
+        <p class="section-desc">اكتب كلمة عربية ثم أضف علامات التشكيل أو أزلها لمقارنة النص المشكول وغير المشكول جنبًا إلى جنب.</p>
+      </div>
+
+      <div class="card">
+        <label for="diacriticsWordInput" class="control-label">اكتب كلمة عربية:</label>
+        <input
+          type="text"
+          id="diacriticsWordInput"
+          class="input-field"
+          value="كتب"
+          placeholder="مثال: كتب، علم، درس..."
+        />
+
+        <div class="diacritics-controls" id="diacriticsButtons">
+          <button type="button" class="mark-btn" data-mark="َ">فتحة (ـَ)</button>
+          <button type="button" class="mark-btn" data-mark="ُ">ضمة (ـُ)</button>
+          <button type="button" class="mark-btn" data-mark="ِ">كسرة (ـِ)</button>
+          <button type="button" class="mark-btn" data-mark="ْ">سكون (ـْ)</button>
+          <button type="button" class="mark-btn" data-mark="ّ">شدّة (ـّ)</button>
+          <button type="button" class="mark-btn" data-mark="ً">تنوين فتح (ـً)</button>
+          <button type="button" class="mark-btn" data-mark="ٌ">تنوين ضم (ـٌ)</button>
+          <button type="button" class="mark-btn" data-mark="ٍ">تنوين كسر (ـٍ)</button>
+          <button type="button" class="btn-ghost" id="stripMarksBtn">إزالة التشكيل</button>
+        </div>
+
+        <div class="side-by-side">
+          <div class="state-panel">
+            <span class="state-tag">النص بالتشكيل الحالي</span>
+            <div class="state-word" id="diacWithMarks">كتب</div>
+          </div>
+
+          <div class="state-panel">
+            <span class="state-tag">النص بعد إزالة التشكيل</span>
+            <div class="state-word" id="diacWithoutMarks">كتب</div>
+          </div>
+        </div>
+
+        <div class="note-box">
+          يساعد التشكيل على توضيح النطق الصحيح والتمييز بين الصيغ الصرفية والدلالية المحتملة، ومع ذلك يظل <strong>السياق اللغوي</strong> عنصرًا حاسمًا في فهم الكلمات العربية؛ إذ غالبًا ما تُكتب النصوص العربية في الاستعمال اليومي دون تشكيل ويحدد السياق معناها المقصود.
+        </div>
+      </div>
+    </section>
+
+    <!-- القسم السادس: ذاكرة الحرف الرقمية -->
+    <section id="memory" class="lab-section">
+      <div class="section-head">
+        <span class="section-tag">القسم السادس</span>
+        <h2 class="section-title">ذاكرة الحرف الرقمية</h2>
+        <p class="section-desc">اضغط على أي مجال تقني لمعرفة دوره العملي في حفظ اللغة العربية ونصوصها وتداولها رقميًا.</p>
+      </div>
+
+      <div class="card">
+        <div class="memory-grid" id="memoryGrid"></div>
+
+        <div class="memory-detail-box" id="memoryDetailBox" aria-live="polite">
+          <h3 id="memoryDetailTitle">رقمنة المخطوطات</h3>
+          <p id="memoryDetailText">تحويل المخطوطات الورقية والتراثية إلى صور عالية الدقة ونصوص قابلة للبحث والفهرسة، مما يحميها من التلف ويُتيح دراستها وحفظها للأجيال.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- التفاعل النهائي -->
+    <footer id="closing" class="final-section">
+      <div class="final-card">
+        <p class="final-quote">
+          الحرف العربي في العالم الرقمي<br />
+          من هويته اللغوية... إلى مستقبله التقني.
+        </p>
+        <p class="hero-subtitle" style="margin-bottom: 22px;">
+          التقنية ليست بديلًا عن اللغة، بل مساحة جديدة لامتدادها.
+        </p>
+        <div class="signature-box">
+          <div class="sig-name">إعداد غالية المالكي</div>
+        </div>
+      </div>
+    </footer>
+
+  </main>
+
+  <script>
+    (function () {
+      "use strict";
+
+      const BASE_ARABIC_LETTERS = [
+        { char: "أ", name: "الألف المهموزة", wordStart: "أَمَل", wordMid: "سَأَلَ", wordEnd: "مَبْدَأ", chain: "أَمَل – سَأَلَ – مَبْدَأ" },
+        { char: "ب", name: "الباء", wordStart: "بَيْت", wordMid: "كَبِير", wordEnd: "كِتَاب", chain: "بَيْت – كَبِير – كِتَاب" },
+        { char: "ت", name: "التاء", wordStart: "تَاج", wordMid: "كِتَابَة", wordEnd: "بِنْت", chain: "تَاج – كِتَابَة – بِنْت" },
+        { char: "ث", name: "الثاء", wordStart: "ثَمَر", wordMid: "مُثَلَّث", wordEnd: "حَدِيث", chain: "ثَمَر – مُثَلَّث – حَدِيث" },
+        { char: "ج", name: "الجيم", wordStart: "جَبَل", wordMid: "مَسْجِد", wordEnd: "تَاج", chain: "جَبَل – مَسْجِد – تَاج" },
+        { char: "ح", name: "الحاء", wordStart: "حَرْف", wordMid: "بَحْر", wordEnd: "صَبَاح", chain: "حَرْف – بَحْر – صَبَاح" },
+        { char: "خ", name: "الخاء", wordStart: "خَبَر", wordMid: "نَخْلَة", wordEnd: "تَارِيخ", chain: "خَبَر – نَخْلَة – تَارِيخ" },
+        { char: "د", name: "الدال", wordStart: "دَرْس", wordMid: "مَدْرَسَة", wordEnd: "مَسْجِد", chain: "دَرْس – مَدْرَسَة – مَسْجِد" },
+        { char: "ذ", name: "الذال", wordStart: "ذِكْر", wordMid: "تَذْكِرَة", wordEnd: "تِلْمِيذ", chain: "ذِكْر – تَذْكِرَة – تِلْمِيذ" },
+        { char: "ر", name: "الراء", wordStart: "رَمْز", wordMid: "كَرِيم", wordEnd: "نُور", chain: "رَمْز – كَرِيم – نُور" },
+        { char: "ز", name: "الزاي", wordStart: "زَمَن", wordMid: "مَزْرَعَة", wordEnd: "رَمْز", chain: "زَمَن – مَزْرَعَة – رَمْز" },
+        { char: "س", name: "السين", wordStart: "سَمَاء", wordMid: "لِسَان", wordEnd: "شَمْس", chain: "سَمَاء – لِسَان – شَمْس" },
+        { char: "ش", name: "الشين", wordStart: "شَمْس", wordMid: "مَشْرِق", wordEnd: "عَرْش", chain: "شَمْس – مَشْرِق – عَرْش" },
+        { char: "ص", name: "الصاد", wordStart: "صَبَاح", wordMid: "نَصَّ", wordEnd: "نَصّ", chain: "صَبَاح – نَصَّ – نَصّ" },
+        { char: "ض", name: "الضاد", wordStart: "ضِيَاء", wordMid: "أَخْضَر", wordEnd: "أَرْض", chain: "ضِيَاء – أَخْضَر – أَرْض" },
+        { char: "ط", name: "الطاء", wordStart: "طَرِيق", wordMid: "مَطَر", wordEnd: "خَطّ", chain: "طَرِيق – مَطَر – خَطّ" },
+        { char: "ظ", name: "الظاء", wordStart: "ظِلّ", wordMid: "مَنْظَر", wordEnd: "حَافِظ", chain: "ظِلّ – مَنْظَر – حَافِظ" },
+        { char: "ع", name: "العين", wordStart: "عَلَم", wordMid: "مَعْلَم", wordEnd: "سَمِعَ", chain: "عَلَم – مَعْلَم – سَمِعَ" },
+        { char: "غ", name: "الغين", wordStart: "غَيْم", wordMid: "لُغَة", wordEnd: "بَلِيغ", chain: "غَيْم – لُغَة – بَلِيغ" },
+        { char: "ف", name: "الفاء", wordStart: "فِكْر", wordMid: "مِفْتَاح", wordEnd: "حَرْف", chain: "فِكْر – مِفْتَاح – حَرْف" },
+        { char: "ق", name: "القاف", wordStart: "قَلَم", wordMid: "تَقْنِيَة", wordEnd: "طَرِيق", chain: "قَلَم – تَقْنِيَة – طَرِيق" },
+        { char: "ك", name: "الكاف", wordStart: "كِتَاب", wordMid: "مَكْتَبَة", wordEnd: "مَلِك", chain: "كِتَاب – مَكْتَبَة – مَلِك" },
+        { char: "ل", name: "اللام", wordStart: "لِسَان", wordMid: "عَلَم", wordEnd: "جَبَل", chain: "لِسَان – عَلَم – جَبَل" },
+        { char: "م", name: "الميم", wordStart: "مَعْلَم", wordMid: "سَمَاء", wordEnd: "قَلَم", chain: "مَعْلَم – سَمَاء – قَلَم" },
+        { char: "ن", name: "النون", wordStart: "نُور", wordMid: "مَنْظَر", wordEnd: "لِسَان", chain: "نُور – مَنْظَر – لِسَان" },
+        { char: "ه", name: "الهاء", wordStart: "هِلَال", wordMid: "مَنْهَج", wordEnd: "وَجْه", chain: "هِلَال – مَنْهَج – وَجْه" },
+        { char: "و", name: "الواو", wordStart: "وَرْد", wordMid: "نُور", wordEnd: "دَلْو", chain: "وَرْد – نُور – دَلْو" },
+        { char: "ي", name: "الياء", wordStart: "يَد", wordMid: "بَيْت", wordEnd: "كُرْسِيّ", chain: "يَد – بَيْت – كُرْسِيّ" }
+      ];
+
+      const EXTRA_ARABIC_FORMS = {
+        "ا": { name: "الألف", wordStart: "أَلِف", wordMid: "كِتَاب", wordEnd: "سَمَا", chain: "كِتَاب – سَمَا – أَلِف" },
+        "إ": { name: "الألف المكسورة الهمزة", wordStart: "إِنْسَان", wordMid: "إِسْنَاد", wordEnd: "بَادِئ", chain: "إِنْسَان – إِسْنَاد" },
+        "آ": { name: "الألف الممدودة", wordStart: "آدَاب", wordMid: "قُرْآن", wordEnd: "مَلْجَأ", chain: "آدَاب – قُرْآن" },
+        "ؤ": { name: "الواو المهموزة", wordStart: "ؤ", wordMid: "سُؤَال", wordEnd: "لُؤْلُؤ", chain: "سُؤَال – لُؤْلُؤ" },
+        "ئ": { name: "الياء المهموزة", wordStart: "ئـ", wordMid: "بِئْر", wordEnd: "شَاطِئ", chain: "بِئْر – شَاطِئ" },
+        "ء": { name: "الهمزة المفردة", wordStart: "ء", wordMid: "ء", wordEnd: "سَمَاء", chain: "سَمَاء – جُزْء" },
+        "ة": { name: "التاء المربوطة", wordStart: "ة", wordMid: "ة", wordEnd: "لُغَة", chain: "لُغَة – مَكْتَبَة" },
+        "ى": { name: "الألف المقصورة", wordStart: "ى", wordMid: "ى", wordEnd: "هُدًى", chain: "هُدًى – مُسْتَشْفَى" }
+      };
+
+      const NON_CONNECTING_AFTER = new Set(["ا", "أ", "إ", "آ", "د", "ذ", "ر", "ز", "و", "ؤ", "ء", "ة", "ى"]);
+
+      const ARABIC_FONTS = [
+        { label: "أميري", css: "'Amiri', serif" },
+        { label: "نوتو نسخ", css: "'Noto Naskh Arabic', serif" },
+        { label: "آي بي إم بلكس", css: "'IBM Plex Sans Arabic', sans-serif" },
+        { label: "تجوال", css: "'Tajawal', sans-serif" },
+        { label: "كايرو", css: "'Cairo', sans-serif" },
+        { label: "عارف رقعة", css: "'Aref Ruqaa', serif" }
+      ];
+
+      const MEMORY_TOPICS = [
+        {
+          id: "manuscripts",
+          icon: "📜",
+          title: "رقمنة المخطوطات",
+          hint: "حفظ التراث المكتوب وصونه",
+          desc: "تحويل المخطوطات والوثائق العربية التاريخية إلى صيغ رقمية عالية الوضوح، مما يحدّ من مخاطر التلف المادي ويُتيح حفظها وإتاحتها للباحثين."
+        },
+        {
+          id: "archiving",
+          icon: "🗄️",
+          title: "الأرشفة الرقمية",
+          hint: "تنظيم المجموعات النصية وفهرستها",
+          desc: "بناء مستودعات رقمية منظمة للمجلات والكتب والدوريات والمدونات العربية مع بيانات وصفية تيسّر الاسترجاع والحفظ طويل الأمد."
+        },
+        {
+          id: "fonts",
+          icon: "✒️",
+          title: "الخطوط الحاسوبية",
+          hint: "نقل الجماليات الخطية إلى الشاشات",
+          desc: "تطوير خطوط رقمية تدعم الخصائص العربية كالاتصال والتشكيل والبدائل الطباعية، ليظهر الحرف العربي بوضوح وجمال في مختلف البيئات."
+        },
+        {
+          id: "unicode",
+          icon: "🔢",
+          title: "الترميز الموحد للنصوص",
+          hint: "ثبات هوية المحرف عبر الأنظمة",
+          desc: "يساعد اعتماد معيار Unicode وترميز UTF-8 على توحيد تمثيل الحروف العربية وتبادلها بين الأنظمة والبرامج، مع مراعاة توافق الترميز ودعم الخطوط للمحارف."
+        },
+        {
+          id: "access",
+          icon: "🌐",
+          title: "إتاحة المحتوى العربي عبر الأجهزة والمنصات",
+          hint: "حضور عربي متكامل وسهل الوصول",
+          desc: "دعم اتجاه الكتابة من اليمين إلى اليسار (RTL) والواجهات العربية في الهواتف والحواسيب والمكتبات الرقمية لتوسيع الوصول إلى المعرفة العربية."
+        }
+      ];
+
+      const DIACRITICS_REGEX = /[ً-ٰٟ]/g;
+
+      function isDiacriticCodePoint(cp) {
+        return (cp >= 0x064B && cp <= 0x065F) || cp === 0x0670;
+      }
+
+      function isArabicCodePoint(cp) {
+        return (cp >= 0x0600 && cp <= 0x06FF) || (cp >= 0x0750 && cp <= 0x077F) || (cp >= 0x08A0 && cp <= 0x08FF);
+      }
+
+      function formatCodePoint(ch) {
+        const cp = ch.codePointAt(0);
+        return "U+" + cp.toString(16).toUpperCase().padStart(4, "0");
+      }
+
+      function getUtf8HexBytes(ch) {
+        const bytes = new TextEncoder().encode(ch);
+        return Array.from(bytes)
+          .map((b) => b.toString(16).toUpperCase().padStart(2, "0"))
+          .join(" ");
+      }
+
+      function getUtf8BinaryBytes(ch) {
+        const bytes = new TextEncoder().encode(ch);
+        return Array.from(bytes)
+          .map((b) => b.toString(2).padStart(8, "0"))
+          .join(" ");
+      }
+
+      function detectArabicLetterName(ch) {
+        const cp = ch.codePointAt(0);
+        if (isDiacriticCodePoint(cp)) {
+          const markNames = {
+            0x064E: "فتحة",
+            0x064F: "ضمة",
+            0x0650: "كسرة",
+            0x0652: "سكون",
+            0x0651: "شدّة",
+            0x064B: "تنوين فتح",
+            0x064C: "تنوين ضم",
+            0x064D: "تنوين كسر",
+            0x0670: "ألف خنجرية"
+          };
+          return markNames[cp] || "علامة تشكيل عربية";
+        }
+        const base = ch.replace(DIACRITICS_REGEX, "");
+        if (EXTRA_ARABIC_FORMS[base]) return EXTRA_ARABIC_FORMS[base].name;
+        const found = BASE_ARABIC_LETTERS.find((item) => item.char === base);
+        if (found) return found.name;
+        if (isArabicCodePoint(cp)) return "محرف عربي";
+        return "محرف غير عربي";
+      }
+
+      function computePositionalForms(rawChar) {
+        const codePoints = Array.from((rawChar || "").trim());
+        const firstNonMark = codePoints.find((c) => !isDiacriticCodePoint(c.codePointAt(0))) || codePoints[0] || "ع";
+        const base = firstNonMark;
+        const baseLetterObj = BASE_ARABIC_LETTERS.find((x) => x.char === base);
+        const extraObj = EXTRA_ARABIC_FORMS[base];
+        const name = detectArabicLetterName(base);
+
+        const canConnectAfter = !NON_CONNECTING_AFTER.has(base);
+
+        // اختبار الحالات المختلفة قبل العرض: حروف لا تتصل بما بعدها، وحروف خاصة أو منفردة
+        const isolatedOnlySet = new Set(["ء"]);
+        const finalOnlyConnectSet = new Set(["ة", "ى"]);
+
+        let initialGlyph = base;
+        let medialGlyph = base;
+        let finalGlyph = base;
+
+        if (isolatedOnlySet.has(base)) {
+          initialGlyph = base;
+          medialGlyph = base;
+          finalGlyph = base;
+        } else if (finalOnlyConnectSet.has(base)) {
+          initialGlyph = `${base} (منفرد)`;
+          medialGlyph = `${base} (متصل سابق فقط)`;
+          finalGlyph = `ـ${base}`;
+        } else if (!canConnectAfter) {
+          // حرف منفصل عما بعده (مثل ا، أ، إ، آ، د، ذ، ر، ز، و، ؤ)
+          initialGlyph = base;
+          medialGlyph = `ـ${base}`;
+          finalGlyph = `ـ${base}`;
+        } else {
+          // حرف يتصل بما قبله وما بعده
+          initialGlyph = `${base}ـ`;
+          medialGlyph = `ـ${base}ـ`;
+          finalGlyph = `ـ${base}`;
+        }
+
+        const startWord = baseLetterObj ? baseLetterObj.wordStart : (extraObj ? extraObj.wordStart : `${base}ـ`);
+        const midWord = baseLetterObj ? baseLetterObj.wordMid : (extraObj ? extraObj.wordMid : `ـ${base}ـ`);
+        const endWord = baseLetterObj ? baseLetterObj.wordEnd : (extraObj ? extraObj.wordEnd : `ـ${base}`);
+        const chain = baseLetterObj ? baseLetterObj.chain : (extraObj ? extraObj.chain : `${startWord} – ${midWord} – ${endWord}`);
+
+        return {
+          base,
+          name,
+          canConnectAfter,
+          initial: {
+            glyph: initialGlyph,
+            word: startWord,
+            note: canConnectAfter ? "متصل بما بعده" : "منفصل عما بعده"
+          },
+          medial: {
+            glyph: medialGlyph,
+            word: midWord,
+            note: canConnectAfter ? "متصل بما قبله وما بعده" : "متصل بما قبله ومنفصل عما بعده"
+          },
+          final: {
+            glyph: finalGlyph,
+            word: endWord,
+            note: "متصل بما قبله"
+          },
+          chain
+        };
+      }
+
+      /* ---------- القسم الأول: استوديو الحروف ---------- */
+      let studioState = {
+        char: "ع",
+        name: "العين",
+        font: ARABIC_FONTS[0]
+      };
+
+      const alphabetGridEl = document.getElementById("alphabetGrid");
+      const studioFreeCharInputEl = document.getElementById("studioFreeCharInput");
+      const resetStudioDefaultBtnEl = document.getElementById("resetStudioDefaultBtn");
+      const studioBigGlyphEl = document.getElementById("studioBigGlyph");
+      const studioLetterNameEl = document.getElementById("studioLetterName");
+      const studioLetterCodeEl = document.getElementById("studioLetterCode");
+      const studioFontPillsEl = document.getElementById("studioFontPills");
+      const studioCompareStripEl = document.getElementById("studioCompareStrip");
+
+      function renderStudio() {
+        studioBigGlyphEl.textContent = studioState.char;
+        studioBigGlyphEl.style.fontFamily = studioState.font.css;
+        studioLetterNameEl.textContent = studioState.name;
+        studioLetterCodeEl.textContent = `${formatCodePoint(studioState.char)} · UTF-8: ${getUtf8HexBytes(studioState.char)}`;
+
+        Array.from(alphabetGridEl.children).forEach((btn) => {
+          btn.classList.toggle("active", btn.dataset.char === studioState.char);
+        });
+
+        Array.from(studioFontPillsEl.children).forEach((btn) => {
+          btn.classList.toggle("active", btn.dataset.fontLabel === studioState.font.label);
+        });
+
+        studioCompareStripEl.innerHTML = "";
+        ARABIC_FONTS.forEach((f) => {
+          const card = document.createElement("div");
+          card.className = "mini-font-card";
+          card.style.borderColor = f.label === studioState.font.label ? "var(--lavender-glow)" : "";
+          card.innerHTML = `
+            <div class="mini-font-glyph" style="font-family:${f.css}">${escapeHtml(studioState.char)}</div>
+            <div class="mini-font-caption">${f.label}</div>
+          `;
+          card.addEventListener("click", () => {
+            studioState.font = f;
+            renderStudio();
+          });
+          studioCompareStripEl.appendChild(card);
+        });
+      }
+
+      function setStudioCharacter(ch, syncJourney) {
+        const codePoints = Array.from((ch || "").trim());
+        if (codePoints.length === 0) return;
+        const target = codePoints[0];
+        studioState.char = target;
+        studioState.name = detectArabicLetterName(target);
+        renderStudio();
+        if (syncJourney) {
+          setJourneyCharacter(target, false);
+        }
+      }
+
+      BASE_ARABIC_LETTERS.forEach((item) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "letter-tile";
+        btn.dataset.char = item.char;
+        btn.textContent = item.char;
+        btn.setAttribute("aria-label", `حرف ${item.name}`);
+        btn.addEventListener("click", () => {
+          studioFreeCharInputEl.value = "";
+          setStudioCharacter(item.char, true);
+        });
+        alphabetGridEl.appendChild(btn);
+      });
+
+      studioFreeCharInputEl.addEventListener("input", (e) => {
+        const val = e.target.value;
+        if (val.trim().length > 0) {
+          setStudioCharacter(val, true);
+        }
+      });
+
+      resetStudioDefaultBtnEl.addEventListener("click", () => {
+        studioFreeCharInputEl.value = "";
+        setStudioCharacter("ع", true);
+      });
+
+      ARABIC_FONTS.forEach((f) => {
+        const pill = document.createElement("button");
+        pill.type = "button";
+        pill.className = "font-pill";
+        pill.dataset.fontLabel = f.label;
+        pill.textContent = f.label;
+        pill.style.fontFamily = f.css;
+        pill.addEventListener("click", () => {
+          studioState.font = f;
+          renderStudio();
+        });
+        studioFontPillsEl.appendChild(pill);
+      });
+
+      /* ---------- القسم الثاني: رحلة الحرف داخل الكلمة ---------- */
+      const journeyFreeCharInputEl = document.getElementById("journeyFreeCharInput");
+      const journeySelectEl = document.getElementById("journeyLetterSelect");
+      const journeyWordInputEl = document.getElementById("journeyWordInput");
+      const posInitialGlyphEl = document.getElementById("posInitialGlyph");
+      const posInitialExampleEl = document.getElementById("posInitialExample");
+      const posInitialNoteEl = document.getElementById("posInitialNote");
+      const posMedialGlyphEl = document.getElementById("posMedialGlyph");
+      const posMedialExampleEl = document.getElementById("posMedialExample");
+      const posMedialNoteEl = document.getElementById("posMedialNote");
+      const posFinalGlyphEl = document.getElementById("posFinalGlyph");
+      const posFinalExampleEl = document.getElementById("posFinalExample");
+      const posFinalNoteEl = document.getElementById("posFinalNote");
+      const chainRuleLabelEl = document.getElementById("chainRuleLabel");
+      const chainWordsDisplayEl = document.getElementById("chainWordsDisplay");
+      const analyzedWordTitleEl = document.getElementById("analyzedWordTitle");
+      const analyzedWordSummaryEl = document.getElementById("analyzedWordSummary");
+      const wordTokensWrapEl = document.getElementById("wordTokensWrap");
+
+      BASE_ARABIC_LETTERS.forEach((item) => {
+        const opt = document.createElement("option");
+        opt.value = item.char;
+        opt.textContent = `${item.char} — ${item.name}`;
+        journeySelectEl.appendChild(opt);
+      });
+
+      let currentJourneyChar = "ع";
+
+      function setJourneyCharacter(rawChar, updateFreeInput) {
+        const info = computePositionalForms(rawChar);
+        currentJourneyChar = info.base;
+
+        if (updateFreeInput) {
+          journeyFreeCharInputEl.value = info.base;
+        }
+
+        const selectMatch = Array.from(journeySelectEl.options).some((o) => o.value === info.base);
+        if (selectMatch) {
+          journeySelectEl.value = info.base;
+        }
+
+        posInitialGlyphEl.textContent = info.initial.glyph;
+        posInitialExampleEl.textContent = info.initial.word;
+        posInitialNoteEl.textContent = info.initial.note;
+
+        posMedialGlyphEl.textContent = info.medial.glyph;
+        posMedialExampleEl.textContent = info.medial.word;
+        posMedialNoteEl.textContent = info.medial.note;
+
+        posFinalGlyphEl.textContent = info.final.glyph;
+        posFinalExampleEl.textContent = info.final.word;
+        posFinalNoteEl.textContent = info.final.note;
+
+        chainRuleLabelEl.textContent = `أمثلة حرف (${info.name}):`;
+        chainWordsDisplayEl.textContent = info.chain;
+        renderWordTokenAnalysis(journeyWordInputEl.value);
+      }
+
+      function renderWordTokenAnalysis(rawWord) {
+        const cleanWord = (rawWord || "").trim();
+        if (!cleanWord) {
+          analyzedWordTitleEl.textContent = "تحليل مواضع حروف الكلمة";
+          analyzedWordSummaryEl.textContent = "اكتب كلمة عربية";
+          wordTokensWrapEl.innerHTML = `<span style="color:var(--text-muted); font-size:0.88rem;">أدخل كلمة في الحقل أعلاه لرؤية موقع كل حرف واتصاله.</span>`;
+          return;
+        }
+
+        const firstWord = cleanWord.split(/\s+/)[0];
+        const chars = Array.from(firstWord).filter((c) => !isDiacriticCodePoint(c.codePointAt(0)));
+        analyzedWordTitleEl.textContent = `تحليل مواضع حروف الكلمة: ${firstWord}`;
+
+        if (chars.length === 0) {
+          analyzedWordSummaryEl.textContent = "";
+          wordTokensWrapEl.innerHTML = "";
+          return;
+        }
+
+        let matchCount = 0;
+        wordTokensWrapEl.innerHTML = "";
+
+        chars.forEach((ch, idx) => {
+          const isFirst = idx === 0;
+          const isLast = idx === chars.length - 1;
+          const prevChar = idx > 0 ? chars[idx - 1] : null;
+          const connectedFromPrev = prevChar ? !NON_CONNECTING_AFTER.has(prevChar) : false;
+          const connectedToNext = !isLast && !NON_CONNECTING_AFTER.has(ch);
+
+          let role = "وسط الكلمة";
+          if (chars.length === 1) role = "حرف مفرد";
+          else if (isFirst) role = "بداية الكلمة";
+          else if (isLast) role = "نهاية الكلمة";
+
+          let connText = "منفصل";
+          if (connectedFromPrev && connectedToNext) connText = "متصل من الجهتين";
+          else if (connectedFromPrev) connText = "متصل بما قبله";
+          else if (connectedToNext) connText = "متصل بما بعده";
+
+          const isTarget = ch === currentJourneyChar;
+          if (isTarget) matchCount++;
+
+          const pill = document.createElement("div");
+          pill.className = "token-pill" + (isTarget ? " matched" : "");
+          pill.innerHTML = `
+            <div class="token-char">${escapeHtml(ch)}</div>
+            <div class="token-role">${role}</div>
+            <div class="token-role" style="color:var(--text-muted);">${connText}</div>
+          `;
+          wordTokensWrapEl.appendChild(pill);
+        });
+
+        analyzedWordSummaryEl.textContent = matchCount > 0
+          ? `ظهر الحرف (${currentJourneyChar}) ${matchCount} مرة في الكلمة`
+          : `الحرف المحدد حاليًا: (${currentJourneyChar})`;
+      }
+
+      journeyFreeCharInputEl.addEventListener("input", (e) => {
+        if (e.target.value.trim().length > 0) {
+          setJourneyCharacter(e.target.value, false);
+        }
+      });
+
+      journeySelectEl.addEventListener("change", (e) => {
+        setJourneyCharacter(e.target.value, true);
+      });
+
+      journeyWordInputEl.addEventListener("input", (e) => {
+        renderWordTokenAnalysis(e.target.value);
+      });
+
+      /* ---------- القسم الثالث: مختبر الخطوط الحاسوبية ---------- */
+      const fontLabTextInputEl = document.getElementById("fontLabTextInput");
+      const fontLabFamilyEl = document.getElementById("fontLabFamily");
+      const fontLabSizeEl = document.getElementById("fontLabSize");
+      const fontLabWeightEl = document.getElementById("fontLabWeight");
+      const fontSizeValueEl = document.getElementById("fontSizeValue");
+      const fontWeightValueEl = document.getElementById("fontWeightValue");
+      const fontLabPreviewEl = document.getElementById("fontLabPreview");
+      const fontComparisonGridEl = document.getElementById("fontComparisonGrid");
+
+      function renderFontsLab() {
+        const rawText = fontLabTextInputEl.value;
+        const displayText = rawText.trim().length > 0 ? rawText : "اكتب نصًا عربيًا لمعاينة الخطوط";
+        const family = fontLabFamilyEl.value;
+        const size = parseInt(fontLabSizeEl.value, 10) || 30;
+        const weight = parseInt(fontLabWeightEl.value, 10) || 600;
+
+        fontSizeValueEl.textContent = `${size}px`;
+        fontWeightValueEl.textContent = `${weight}`;
+
+        fontLabPreviewEl.textContent = displayText;
+        fontLabPreviewEl.style.fontFamily = family;
+        fontLabPreviewEl.style.fontSize = `${size}px`;
+        fontLabPreviewEl.style.fontWeight = weight;
+
+        fontComparisonGridEl.innerHTML = "";
+        ARABIC_FONTS.forEach((f) => {
+          const item = document.createElement("div");
+          item.className = "compare-item";
+          item.innerHTML = `
+            <span class="compare-font-tag">${f.label}</span>
+            <div class="compare-sample" style="font-family:${f.css}; font-weight:${weight};">${escapeHtml(displayText)}</div>
+          `;
+          fontComparisonGridEl.appendChild(item);
+        });
+      }
+
+      function escapeHtml(str) {
+        return str
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      [fontLabTextInputEl, fontLabFamilyEl, fontLabSizeEl, fontLabWeightEl].forEach((el) => {
+        el.addEventListener("input", renderFontsLab);
+        el.addEventListener("change", renderFontsLab);
+      });
+
+      /* ---------- القسم الرابع: كيف يفهم الجهاز الحرف؟ ---------- */
+      const encodingCharInputEl = document.getElementById("encodingCharInput");
+      const encodingSamplesEl = document.getElementById("encodingSamples");
+      const encodingErrorEl = document.getElementById("encodingError");
+      const encCharOutEl = document.getElementById("encCharOut");
+      const encNameOutEl = document.getElementById("encNameOut");
+      const encUnicodeOutEl = document.getElementById("encUnicodeOut");
+      const encUtf8OutEl = document.getElementById("encUtf8Out");
+      const encodingSeqBodyEl = document.getElementById("encodingSeqBody");
+
+      const SAMPLE_CHARS = ["أ", "ب", "ت", "ج", "ض", "ع", "ق", "م", "ه", "ي"];
+
+      SAMPLE_CHARS.forEach((ch) => {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.className = "sample-chip";
+        b.textContent = ch;
+        b.addEventListener("click", () => {
+          encodingCharInputEl.value = ch;
+          updateEncodingLab(ch);
+        });
+        encodingSamplesEl.appendChild(b);
+      });
+
+      function updateEncodingLab(rawInput) {
+        const trimmed = (rawInput || "").trim();
+        if (!trimmed) {
+          encodingErrorEl.textContent = "يرجى إدخال حرف أو نص عربي لحساب قيم Unicode وUTF-8 الفعلية.";
+          encodingErrorEl.classList.add("visible");
+          encodingSeqBodyEl.innerHTML = "";
+          return;
+        }
+
+        const codePoints = Array.from(trimmed);
+        const firstChar = codePoints[0];
+        const anyNonArabic = codePoints.some((c) => {
+          const cp = c.codePointAt(0);
+          return cp > 32 && !isArabicCodePoint(cp);
+        });
+
+        if (anyNonArabic) {
+          encodingErrorEl.textContent = "تنبيه: تم اكتشاف محرف خارج النطاق العربي؛ يُعرض الترميز الفعلي لكل محرف مدخل، ويُفضّل إدخال حروف أو كلمات عربية.";
+          encodingErrorEl.classList.add("visible");
+        } else {
+          encodingErrorEl.textContent = "";
+          encodingErrorEl.classList.remove("visible");
+        }
+
+        encCharOutEl.textContent = firstChar;
+        encNameOutEl.textContent = detectArabicLetterName(firstChar);
+        encUnicodeOutEl.textContent = formatCodePoint(firstChar);
+        encUtf8OutEl.textContent = getUtf8HexBytes(firstChar);
+
+        encodingSeqBodyEl.innerHTML = "";
+        codePoints.slice(0, 18).forEach((cpChar) => {
+          if (cpChar === " ") return;
+          const tr = document.createElement("tr");
+          tr.innerHTML = `
+            <td style="font-family:'Amiri',serif; font-size:1.35rem; font-weight:700;">${escapeHtml(cpChar)}</td>
+            <td>${escapeHtml(detectArabicLetterName(cpChar))}</td>
+            <td class="mono-ltr">${formatCodePoint(cpChar)}</td>
+            <td class="mono-ltr">${getUtf8HexBytes(cpChar)}</td>
+            <td class="mono-ltr">${getUtf8BinaryBytes(cpChar)}</td>
+          `;
+          encodingSeqBodyEl.appendChild(tr);
+        });
+      }
+
+      encodingCharInputEl.addEventListener("input", (e) => {
+        updateEncodingLab(e.target.value);
+      });
+
+      /* ---------- القسم الخامس: الحرف والتشكيل ---------- */
+      const diacriticsWordInputEl = document.getElementById("diacriticsWordInput");
+      const diacriticsButtonsEl = document.getElementById("diacriticsButtons");
+      const stripMarksBtnEl = document.getElementById("stripMarksBtn");
+      const diacWithMarksEl = document.getElementById("diacWithMarks");
+      const diacWithoutMarksEl = document.getElementById("diacWithoutMarks");
+
+      function renderDiacriticsLab() {
+        const current = diacriticsWordInputEl.value;
+        const stripped = current.replace(DIACRITICS_REGEX, "");
+
+        diacWithMarksEl.textContent = current.trim() ? current : "—";
+        diacWithoutMarksEl.textContent = stripped.trim() ? stripped : "—";
+      }
+
+      diacriticsWordInputEl.addEventListener("input", renderDiacriticsLab);
+
+      diacriticsButtonsEl.querySelectorAll(".mark-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const mark = btn.dataset.mark;
+          let val = diacriticsWordInputEl.value;
+          if (!val.trim()) {
+            val = "كتب";
+          }
+          const start = diacriticsWordInputEl.selectionStart;
+          const end = diacriticsWordInputEl.selectionEnd;
+
+          if (typeof start === "number" && typeof end === "number" && (start > 0 || end > 0)) {
+            const insertPos = Math.max(start, end);
+            val = val.slice(0, insertPos) + mark + val.slice(insertPos);
+            diacriticsWordInputEl.value = val;
+            renderDiacriticsLab();
+            diacriticsWordInputEl.focus();
+            diacriticsWordInputEl.setSelectionRange(insertPos + mark.length, insertPos + mark.length);
+          } else {
+            diacriticsWordInputEl.value = val + mark;
+            renderDiacriticsLab();
+          }
+        });
+      });
+
+      stripMarksBtnEl.addEventListener("click", () => {
+        diacriticsWordInputEl.value = diacriticsWordInputEl.value.replace(DIACRITICS_REGEX, "");
+        renderDiacriticsLab();
+      });
+
+      /* ---------- القسم السادس: ذاكرة الحرف الرقمية ---------- */
+      const memoryGridEl = document.getElementById("memoryGrid");
+      const memoryDetailTitleEl = document.getElementById("memoryDetailTitle");
+      const memoryDetailTextEl = document.getElementById("memoryDetailText");
+
+      function renderMemorySection(activeId) {
+        memoryGridEl.innerHTML = "";
+        MEMORY_TOPICS.forEach((topic) => {
+          const tile = document.createElement("button");
+          tile.type = "button";
+          tile.className = "memory-tile" + (topic.id === activeId ? " active" : "");
+          tile.innerHTML = `
+            <span class="memory-icon">${topic.icon}</span>
+            <span class="memory-tile-title">${topic.title}</span>
+            <span class="memory-tile-hint">${topic.hint}</span>
+          `;
+          tile.addEventListener("click", () => {
+            memoryDetailTitleEl.textContent = topic.title;
+            memoryDetailTextEl.textContent = topic.desc;
+            renderMemorySection(topic.id);
+          });
+          memoryGridEl.appendChild(tile);
+        });
+      }
+
+      /* إبراز الرابط النشط أثناء التمرير */
+      const navLinks = Array.from(document.querySelectorAll(".nav-link"));
+      const observedSections = navLinks
+        .map((link) => document.querySelector(link.getAttribute("href")))
+        .filter(Boolean);
+
+      if ("IntersectionObserver" in window && observedSections.length > 0) {
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                const id = "#" + entry.target.id;
+                navLinks.forEach((l) => l.classList.toggle("active", l.getAttribute("href") === id));
+              }
+            });
+          },
+          { rootMargin: "-25% 0px -60% 0px", threshold: 0.05 }
+        );
+        observedSections.forEach((sec) => observer.observe(sec));
+      }
+
+      /* التهيئة الأولية */
+      renderStudio();
+      setJourneyCharacter("ع", true);
+      renderFontsLab();
+      updateEncodingLab(encodingCharInputEl.value);
+      renderDiacriticsLab();
+      renderMemorySection(MEMORY_TOPICS[0].id);
+    })();
+  </script>
+</body>
+</html>
